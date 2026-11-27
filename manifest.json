@@ -1,0 +1,23 @@
+{
+  "id": "./",
+  "name": "Product Price Comparison",
+  "short_name": "Price Compare",
+  "description": "Compare product prices across stores, including delivery fees.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f4faff",
+  "theme_color": "#0284c7",
+  "icons": [
+    {
+      "src": "./icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}

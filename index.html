@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta name="theme-color" content="#0284c7">
+  <link rel="manifest" href="manifest.json">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#173b35">
+  <title>Product Price Comparison</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <main class="app">
+    <header class="page-header">
+      <p class="eyebrow">SMART SHOPPING</p>
+      <h1>Product Price Comparison</h1>
+      <p class="subtitle">
+        Compare prices across stores to find the best deal, including delivery.
+      </p>
+    </header>
+    <button id="install-button" class="primary-button" type="button" hidden>
+  Install App
+</button>
+
+    <section class="summary" aria-label="Price comparison summary">
+      <article class="summary-card">
+        <h2>Product offers</h2>
+        <p id="offer-count">0</p>
+      </article>
+
+      <article class="summary-card">
+        <h2>Products compared</h2>
+        <p id="product-count">0</p>
+      </article>
+
+      <article class="summary-card">
+        <h2>Lowest total price</h2>
+        <p id="lowest-price">₱0.00</p>
+      </article>
+    </section>
+
+    <section class="panel">
+      <h2>Add a store price</h2>
+      <p class="section-description">
+       Enter the same product from each store to compare prices.
+      </p>
+
+      <form id="offer-form">
+        <div class="form-grid">
+          <label>
+            Product name
+            <input
+              id="product-name"
+              name="productName"
+              type="text"
+              placeholder="e.g. Headphones"
+              required
+            >
+          </label>
+
+          <label>
+            Store name
+            <input
+              id="store-name"
+              name="storeName"
+              type="text"
+              placeholder="e.g. Store A"
+              required
+            >
+          </label>
+
+          <label>
+            Product price (₱)
+            <input
+              id="item-price"
+              name="itemPrice"
+              type="number"
+              min="0"
+              step="0.01"
+              placeholder="e.g. 1200"
+              required
+            >
+          </label>
+
+          <label>
+            Delivery fee (₱)
+            <input
+              id="delivery-fee"
+              name="deliveryFee"
+              type="number"
+              min="0"
+              step="0.01"
+              placeholder="e.g. 50"
+              value="0"
+            >
+          </label>
+        </div>
+
+        <button type="submit" class="primary-button">Add price offer</button>
+      </form>
+    </section>
+
+    <section class="panel">
+      <div class="list-header">
+        <div>
+          <h2>Price comparison</h2>
+          <p class="section-description">
+            The total price includes the product price and delivery fee.
+          </p>
+        </div>
+
+        <label class="search-label">
+          Search product
+          <input
+            id="search-input"
+            type="search"
+            placeholder="Search products..."
+          >
+        </label>
+      </div>
+
+      <div id="comparison-list" class="comparison-list" aria-live="polite">
+        <p class="empty-state">
+          No price offers yet. Add one using the form above.
+        </p>
+      </div>
+    </section>
+  </main>
+</body>
+</html>
