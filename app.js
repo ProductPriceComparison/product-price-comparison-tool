@@ -75,8 +75,8 @@ function render() {
     emptyMessage.className = "empty-state";
     emptyMessage.textContent =
       offers.length === 0
-        ? "Wala pang price offers. Magdagdag ng produkto mula sa form sa itaas."
-        : "Walang produktong tumugma sa iyong search.";
+        ? "No price offers yet. Add one using the form above."
+        : "No products matched your search.";
     comparisonList.append(emptyMessage);
     return;
   }
